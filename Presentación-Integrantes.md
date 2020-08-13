@@ -1,6 +1,6 @@
 # Johann Fernando Trigos 
 
-![Foto_JT](https://github.com/IngSwEspec2030/SiMed/blob/master/images/Foto_JT.jpg)
+![Foto_JT](https://github.com/IngSwEspec2030/SiMed/blob/master/images/integrantes/Foto_JT.jpg)
   ###  Biografía:
  Ingeniero de Sistemas de la Universidad Francisco de Paula Santander Ocaña, poseo 6 años de experiencia en el sector Financiero en los que he desarrollado competencias orientadas al logro, liderazgo y capacidad de dirigir equipos de trabajo. Tengo la capacidad de adoptar, adaptar e implementar nuevas tecnologías que apoyen los negocios, basado en la capacidad de Investigación y aprendizaje continuo. He adquirido conocimiento para desempeñar rol de DevOps Engineer. Tengo amplia capacidad para establecer relaciones con diferentes personas y profesionales de diferentes disciplinas, sentido de la responsabilidad social y principios que están basados en la ética, la transparencia y la honestidad.​
 
@@ -20,7 +20,7 @@ Lider Tecnico – Desarrollador​
 
 #Kattya Alexandra Peña Nieto​
 
-![](https://github.com/IngSwEspec2030/SiMed/blob/master/images/Foto_KP.jpeg)
+![](https://github.com/IngSwEspec2030/SiMed/blob/master/images/integrantes/Foto_KP.jpeg)
 
  ###   Biografía:​
 
@@ -44,7 +44,7 @@ Ingeniera de Sistemas de a Universidad Distrital Francisco José de Caldas con m
 
 # Jose Esteban Betín
 
-![](https://github.com/IngSwEspec2030/SiMed/blob/master/images/Foto_JB.jpeg)
+![](https://github.com/IngSwEspec2030/SiMed/blob/master/images/integrantes/Foto_JB.jpeg)
 
 
  ###   Biografía:​
@@ -57,7 +57,7 @@ Ingeniera de Sistemas de a Universidad Distrital Francisco José de Caldas con m
 
 # Johan Cespedes
 
-![](https://github.com/IngSwEspec2030/SiMed/blob/master/images/Foto_JC.jpeg)
+![](https://github.com/IngSwEspec2030/SiMed/blob/master/images/integrantes/Foto_JC.jpeg)
 
 
  ###   Biografía:​
@@ -71,7 +71,7 @@ Ingeniera de Sistemas de a Universidad Distrital Francisco José de Caldas con m
 
 # Javier Becerra
 
-![](https://github.com/IngSwEspec2030/SiMed/blob/master/images/Foto_JAB.jpeg)
+![](https://github.com/IngSwEspec2030/SiMed/blob/master/images/integrantes/Foto_JAB.jpeg)
 
     ### Biografía:​
 
