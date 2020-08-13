@@ -41,3 +41,42 @@ Ingeniera de Sistemas de a Universidad Distrital Francisco José de Caldas con m
     Planear y diseñar las pruebas de calidad del producto​
 
     Ejecutar las Pruebas de Calidad, Regresiones y pruebas de
+
+# Jose Esteban Betín
+
+![](https://github.com/IngSwEspec2030/SiMed/blob/master/images/Foto_JB.jpeg)
+
+
+ ###   Biografía:​
+
+
+ ###   Cargo: ​
+
+###   Responsabilidades:​
+
+
+# Johan Cespedes
+
+![](https://github.com/IngSwEspec2030/SiMed/blob/master/images/Foto_JC.jpeg)
+
+
+ ###   Biografía:​
+
+
+ ###   Cargo: ​
+
+###   Responsabilidades:​
+
+
+
+# Javier Becerra
+
+![](https://github.com/IngSwEspec2030/SiMed/blob/master/images/Foto_JAB.jpeg)
+
+
+ ###   Biografía:​
+
+
+ ###   Cargo: ​
+
+###   Responsabilidades:​
