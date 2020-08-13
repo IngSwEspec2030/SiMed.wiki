@@ -73,10 +73,20 @@ Ingeniera de Sistemas de a Universidad Distrital Francisco José de Caldas con m
 
 ![](https://github.com/IngSwEspec2030/SiMed/blob/master/images/Foto_JAB.jpeg)
 
+    ### Biografía:​
 
- ###   Biografía:​
+Ingeniero Electrónico de la Universidad Santiago de Cali, desde 2013 he desempeñado cargos relacionados al Desarrollo de Software, lineamientos de arquitectura de software, definición e implementación de procesos de logística, a través de la experiencia he desarrollado habilidades para creacion de software como DB2, Oracle, MySQL, PostGreSQL, la definición de proyectos de software a solicitud del cliente, aplicando estándares y prácticas de calidad; sólida experiencia en pruebas de software, creación e implementación de estrategias de prueba, planes de prueba y casos de prueba ​
 
+   ### Cargo: ​
 
- ###   Cargo: ​
+    Ingeniero de Desarrollo​
 
-###   Responsabilidades:​
+    Ingeniero Procesos de Integración​
+
+### Responsabilidades:​
+
+    Desarrollo de software basado en requerimientos del cliente.​
+
+    Diseño, planeación e implementación de aplicativo para procesamiento de formularios variables  en plantas de impresión.​
+
+    Acompañamiento técnico y de arquiectura para toma de decisiones en proyectos.
