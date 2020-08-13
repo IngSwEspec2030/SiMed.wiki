@@ -1,0 +1,1 @@
+[LluviaDeIdeas.pdf](https://github.com/IngSwEspec2030/SiMed/blob/master/documents/LluviaIdeas/LluviaIdeas.pdf)
