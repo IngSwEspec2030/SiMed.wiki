@@ -1,0 +1,1 @@
+![](https://github.com/IngSwEspec2030/SiMed/blob/master/documents/LeanKanvas/LeanKanvas.jpeg)
