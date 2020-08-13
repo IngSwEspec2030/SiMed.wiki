@@ -1,0 +1,1 @@
+En esta sección se encuentran las actas de reuniones realizadas por el equipo
