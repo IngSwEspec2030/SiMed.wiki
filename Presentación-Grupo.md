@@ -16,3 +16,28 @@ Lider Tecnico – Desarrollador​
 *     Apoyar especificaciones tecnicas y funcionales.​
 
 *     Gestionar servidores y herramientas requeridas para el desarrollo del software
+
+
+#Kattya Alexandra Peña Nieto​
+
+![](https://github.com/IngSwEspec2030/SiMed/blob/master/images/Foto_KP.jpeg)
+
+ ###   Biografía:​
+
+Ingeniera de Sistemas de a Universidad Distrital Francisco José de Caldas con más de 8 años de experiencia en: Pruebas y Auditorias de calidad, definición e implementación de procesos, experiencia con bases de datos relacionales como DB2, Oracle, MySQL, PostGreSQL, la definición de proyectos de software a solicitud del cliente, aplicando estándares y prácticas de calidad; sólida experiencia en pruebas de software, creación e implementación de estrategias de prueba, planes de prueba y casos de prueba ​
+
+ ###   Cargo: ​
+
+    Ingeniera de Pruebas de Calidad​
+
+    Desarrollador​
+
+###   Responsabilidades:​
+
+    Construir la aplicación de acuerdo a los requerimientos​
+
+    Revisar los requerimientos y evaluar su completitud respecto a las necesidades del negocio​
+
+    Planear y diseñar las pruebas de calidad del producto​
+
+    Ejecutar las Pruebas de Calidad, Regresiones y pruebas de
