@@ -57,11 +57,11 @@ Ingeniera de Sistemas de a Universidad Distrital Francisco José de Caldas con m
 
 # Johan Cespedes
 
-![](https://github.com/IngSwEspec2030/SiMed/blob/master/images/integrantes/Foto_JC.jpeg)
-
+![](https://github.com/IngSwEspec2030/SiMed/blob/master/images/integrantes/Foto_JC.jpeg = 100x20)
 
  ###   Biografía:​
 
+Ingeniero de sistemas egresado de la Universidad Minuto de Dios con 5 años de experiencia, entre algunos cargos ocupados jefe de sistemas de información y comunicaciones, ingeniero implementador de sistemas de seguridad de la información, líder técnico de proyectos de Software de menor escala, Ingeniero auxiliar para la construcción de planeación y políticas de tecnología, actualmente se hace parte de un grupo de desarrollo como desarrollador de aplicaciones empresariales. 
 
  ###   Cargo: ​
 
@@ -70,7 +70,6 @@ Ingeniera de Sistemas de a Universidad Distrital Francisco José de Caldas con m
 
 
 # Javier Becerra
-
 ![](https://github.com/IngSwEspec2030/SiMed/blob/master/images/integrantes/Foto_JAB.jpeg)
 
     ### Biografía:​
