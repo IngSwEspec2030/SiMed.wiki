@@ -63,9 +63,17 @@ Ingeniera de Sistemas de a Universidad Distrital Francisco José de Caldas con m
 
 Ingeniero de sistemas egresado de la Universidad Minuto de Dios con 5 años de experiencia, entre algunos cargos ocupados jefe de sistemas de información y comunicaciones, ingeniero implementador de sistemas de seguridad de la información, líder técnico de proyectos de Software de menor escala, Ingeniero auxiliar para la construcción de planeación y políticas de tecnología, actualmente se hace parte de un grupo de desarrollo como desarrollador de aplicaciones empresariales. 
 
- ###   Cargo: ​
+ ###   Cargo:
+    
+    Arquitecto​
+
+    Desarrollador​ ​
 
 ###   Responsabilidades:​
+
+Colaborar con los demás integrantes del equipo para determinar los requisitos funcionales y no funcionales del proyecto
+Asesorar sobre el uso de herramientas y soluciones que permitan utilizar el software como habilitador de la capacidad de negocio de la organización 
+Desarrollar componentes del sistema empleando las tecnologías seleccionadas que cumplan con la necesidad y los requerimientos del cliente 
 
 
 
