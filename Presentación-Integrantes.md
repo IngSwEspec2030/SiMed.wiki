@@ -71,9 +71,11 @@ Ingeniero de sistemas egresado de la Universidad Minuto de Dios con 5 años de e
 
 ###   Responsabilidades:​
 
-Colaborar con los demás integrantes del equipo para determinar los requisitos funcionales y no funcionales del proyecto
-Asesorar sobre el uso de herramientas y soluciones que permitan utilizar el software como habilitador de la capacidad de negocio de la organización 
-Desarrollar componentes del sistema empleando las tecnologías seleccionadas que cumplan con la necesidad y los requerimientos del cliente 
+      Colaborar con los demás integrantes del equipo para determinar los requisitos funcionales y no funcionales del proyecto
+     
+      Asesorar sobre el uso de herramientas y soluciones que permitan utilizar el software como habilitador de la capacidad de negocio de la organización 
+
+      Desarrollar componentes del sistema empleando las tecnologías seleccionadas que cumplan con la necesidad y los requerimientos del cliente 
 
 
 
