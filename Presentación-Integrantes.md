@@ -57,7 +57,7 @@ Ingeniera de Sistemas de a Universidad Distrital Francisco José de Caldas con m
 
 # Johan Cespedes
 
-![](https://github.com/IngSwEspec2030/SiMed/blob/master/images/integrantes/Foto_JC.jpeg =100x20)
+![](https://github.com/IngSwEspec2030/SiMed/blob/master/images/integrantes/Foto_JC.jpeg=100x20)
 
  ###   Biografía:​
 
