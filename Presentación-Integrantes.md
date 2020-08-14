@@ -49,11 +49,21 @@ Ingeniera de Sistemas de a Universidad Distrital Francisco José de Caldas con m
 
  ###   Biografía:​
 
+Ingeniero de Sistemas, estudiante de especialización en Arquitectura Empresarial de Software. Cuento con amplia experiencia en la gestión de desarrollo de aplicaciones de autogestión de clientes y su integración con distintos canales como chatbots, portales web y aplicaciones móviles. He estado en el rol de scrum master con equipos de desarrollo de software, apoyando tanto la adherencia a la metodología, como en el seguimiento de lineamientos de arquitectura y DevOps.
+
 
  ###   Cargo: ​
+      Arquitecto
+
+      Desarrollador
 
 ###   Responsabilidades:​
 
+      Colaborar con los demás integrantes del equipo para determinar los requisitos funcionales y no funcionales del proyecto
+     
+      Asesorar sobre el uso de herramientas y soluciones que permitan utilizar el software como habilitador de la capacidad de negocio de la organización 
+
+      Desarrollar componentes del sistema empleando las tecnologías seleccionadas que cumplan con la necesidad y los requerimientos del cliente
 
 # Johan Cespedes
 
