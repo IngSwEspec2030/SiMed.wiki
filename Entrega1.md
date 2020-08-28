@@ -11,5 +11,6 @@
 
 [Costos](https://github.com/IngSwEspec2030/SiMed/blob/master/documents/Costos/Gestion%20de%20costos_SiMed.xlsx)
 
+[Mockup](https://github.com/IngSwEspec2030/SiMed/tree/master/images/mockup/Imagenes)
 
 [Presentacion Entrega 1](https://github.com/IngSwEspec2030/SiMed/blob/master/documents/Presentaciones/Presentacion_entrega_1.pptx)
