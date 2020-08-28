@@ -1,6 +1,6 @@
 [Informe Gerencial ](https://github.com/IngSwEspec2030/SiMed/blob/master/documents/Informes/Gerenciales/Informegerencial.docx)
 
-[Informe Final Entrega 1 ](https://github.com/IngSwEspec2030/SiMed/blob/master/documents/Informes/Entregas/PrimeraEntrega/Ejercicio%201%20-Ingenier%C3%ADa%20de%20Software.docx)
+[Informe Final Entrega 1 ](https://github.com/IngSwEspec2030/SiMed/blob/master/documents/Informes/Entregas/PrimeraEntrega/Informe_Primera_Entrega.docx)
 
 [Requisitos](https://github.com/IngSwEspec2030/SiMed/blob/master/documents/Requisitos/Requisitos.docx)
 
@@ -12,4 +12,4 @@
 [Costos](https://github.com/IngSwEspec2030/SiMed/blob/master/documents/Costos/Gestion%20de%20costos_SiMed.xlsx)
 
 
-[Presentacion Entrega 1](https://github.com/IngSwEspec2030/SiMed/blob/master/documents/Presentaciones/Entrega%201V2.pptx)
+[Presentacion Entrega 1](https://github.com/IngSwEspec2030/SiMed/blob/master/documents/Presentaciones/Presentacion_entrega_1.pptx)
