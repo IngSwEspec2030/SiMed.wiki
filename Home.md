@@ -7,6 +7,7 @@
 3. [Lean Kanvas](https://github.com/IngSwEspec2030/SiMed/wiki/Lean-Kanvas)
 4. [DOFA](https://github.com/IngSwEspec2030/SiMed/blob/master/documents/DOFA/DOFA.pdf)
 5. [Entrega 1](https://github.com/IngSwEspec2030/SiMed/wiki/Entrega1)
+5. [Entrega 2](https://github.com/IngSwEspec2030/SiMed/wiki/Entrega2)
 6. [Actas](https://github.com/IngSwEspec2030/SiMed/wiki/Actas)
 
 
