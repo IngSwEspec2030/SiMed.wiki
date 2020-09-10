@@ -8,6 +8,7 @@
 4. [DOFA](https://github.com/IngSwEspec2030/SiMed/blob/master/documents/DOFA/DOFA.pdf)
 5. [Entrega 1](https://github.com/IngSwEspec2030/SiMed/wiki/Entrega1)
 5. [Entrega 2](https://github.com/IngSwEspec2030/SiMed/wiki/Entrega2)
+6. [Análisis código estático](https://github.com/IngSwEspec2030/SiMed/wiki/AnalisisCodigoEstatico)
 6. [Actas](https://github.com/IngSwEspec2030/SiMed/wiki/Actas)
 
 
