@@ -1,5 +1,5 @@
 # Bienvenido a la Wiki de Simed
-
+![Simed](https://github.com/IngSwEspec2030/SiMed/blob/master/application/frontend/src/assets/images/logo-icon.png)
 ### Tabla de contenido
 
 1. [Integrantes](https://github.com/IngSwEspec2030/SiMed/wiki/Presentaci%C3%B3n-Integrantes)
