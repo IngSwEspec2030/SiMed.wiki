@@ -1,4 +1,4 @@
-#Entrega 2 para el aplicativo SIMED
+## Entrega 2 para el aplicativo SIMED
 
 [Informe Gerencial](https://github.com/IngSwEspec2030/SiMed/blob/master/documents/Informes/Gerenciales/InformeGerencialEntrega2.pdf) 
 
