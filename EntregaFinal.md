@@ -1,6 +1,8 @@
 # Entrega Final Simed
 
-[Informe](https://github.com/IngSwEspec2030/SiMed/blob/master/documents/Informes/Entregas/Tercera%20Entrega/Simed%20-Ingenier%C3%ADa%20de%20Software.docx)
+[Informe Gerencial](https://github.com/IngSwEspec2030/SiMed/blob/master/documents/Informes/Gerenciales/Informe%20gerencial3.docx)
+
+[Informe Detallado](https://github.com/IngSwEspec2030/SiMed/blob/master/documents/Informes/Entregas/Tercera%20Entrega/Simed%20-Ingenier%C3%ADa%20de%20Software.docx)
 
 [Burndown Chart](https://github.com/IngSwEspec2030/SiMed/tree/master/documents/Informes/Burndown)
 
