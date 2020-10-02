@@ -6,6 +6,8 @@
 
 [Presentación Final](https://github.com/IngSwEspec2030/SiMed/blob/master/documents/Presentaciones/Presentacion_entrega_3.pptx)
 
+[Análisis código estático](https://github.com/IngSwEspec2030/SiMed/wiki/AnalisisCodigoEstatico)
+
 [Burndown Chart](https://github.com/IngSwEspec2030/SiMed/tree/master/documents/Informes/Burndown)
 
 [Start Fish](https://github.com/IngSwEspec2030/SiMed/blob/master/documents/Starfish/Starfish%20retrospective%20J4K.png)
